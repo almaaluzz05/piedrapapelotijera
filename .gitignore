@@ -1,0 +1,36 @@
+# Compiled object files and executables
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Debug and build outputs
+*.ilk
+*.pdb
+*.idb
+*.log
+build/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
